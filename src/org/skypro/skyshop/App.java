@@ -10,14 +10,14 @@ public class App {
     ProductBasket basket = new ProductBasket();
 
     // Создание продуктов
-        Product meet = new Product("Мясо", 750);
+        Product meet1 = new Product("Мясо", 750);
         Product water = new Product("Вода", 120);
         Product potato = new Product("Картофель", 80);
         Product salt = new Product("Соль", 100);
         Product salad = new Product("Салат", 150);
 
     // добавление продуктов в корзину
-        basket.addProduct(meet);
+        basket.addProduct(meet1);
         basket.addProduct(water);
         basket.addProduct(potato);
         basket.addProduct(salt);
